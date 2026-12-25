@@ -1,0 +1,42 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Треугольники: ОГЭ №15</title>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--fg:#211e1f;--soft:#efeeeb;--red:#e60023}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#191718;--fg:#f4f1f2;--soft:#2d2a2b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 Onest,system-ui,sans-serif}
+header,main,section{max-width:1200px;margin:auto;padding:12px 16px}
+h1{font-size:26px;margin:0;font-weight:800}h3{font-size:15px;margin:16px 0 6px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:20px;align-items:start}
+@media(max-width:860px){main{grid-template-columns:1fr}}
+button,input,a.b{font:inherit;border:0;border-radius:99px;background:var(--soft);color:var(--fg);padding:8px 13px;cursor:pointer}
+button.on{background:var(--fg);color:var(--bg)}button.r{background:var(--red);color:#fff}
+input[type=number],input.t{width:74px;border-radius:12px;cursor:text}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.board{background:#fff;border-radius:32px;box-shadow:0 4px 28px #0002;overflow:hidden}
+.board svg{display:block;width:100%;touch-action:none;user-select:none}
+.dot{width:32px;height:32px;padding:0;border:3px solid transparent}.dot.on{border-color:var(--fg)}
+table{border-collapse:collapse}td{padding:3px}
+#story{background:var(--soft);border-radius:24px;padding:14px 18px;margin-bottom:12px}
+#story p{margin:6px 0 10px;font-size:17px}
+#pins{columns:4 230px;column-gap:16px}
+.pin{break-inside:avoid;margin:0 0 16px;cursor:pointer;display:block;width:100%;padding:0;background:none;border-radius:24px;text-align:left}
+.pin div{border-radius:24px;overflow:hidden}.pin svg{display:block;width:100%}.pin b{display:block;padding:8px 6px}
+</style></head><body>
+<header><h1>Треугольники, задание №15</h1><div>Тяните вершины, отмечайте равные элементы и разбирайте задачи по шагам.</div></header>
+<main><div>
+<div id="story" hidden></div>
+<div class="board"><svg id="svg" viewBox="0 0 600 460"></svg></div>
+<p id="info"></p></div>
+<aside>
+<h3>Треугольник</h3><div class="row" id="types"></div>
+<div class="row" style="margin-top:8px">∠A <input type="number" id="ia" min="1" max="178" value="70"> ∠B <input type="number" id="ib" min="1" max="178" value="55"><button class="r" id="build">Построить</button></div>
+<h3>Что делает нажатие на чертёж</h3><div class="row" id="modes"></div>
+<div class="row" id="colors" style="margin-top:8px"></div>
+<div class="row" id="counts" style="margin-top:8px"></div>
+<h3>Линии и внешние углы</h3><table id="tools"></table>
+<h3>Подписи углов (70°, x, ?)</h3><div class="row" id="labs"></div>
+<div class="row" style="margin-top:16px"><button id="deg">Все градусы</button><button id="clear">Убрать отметки</button><button id="save">Скачать картинку</button></div>
+</aside></main>
+<section><h2>Разобранные примеры</h2><div id="pins"></div></section>
+<script src="app.js"></script></body></html>
